@@ -1,0 +1,7 @@
+# Packet Tracer backups and temp files
+*.bak
+*~
+
+# Windows
+desktop.ini
+Thumbs.db
